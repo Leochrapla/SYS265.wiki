@@ -24,6 +24,12 @@ sudo hostnamectl-hostname (hostname)
 sudoedit /etc/hosts > edit ubuntu to your selected hostname
 done
 
+# installing docker
+https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-22-04 
+# installing Wordpress using Docker
+https://github.com/docker/awesome-compose/tree/master/wordpress-mysql
+
+
 
 
 
