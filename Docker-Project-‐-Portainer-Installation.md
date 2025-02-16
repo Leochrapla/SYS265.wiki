@@ -2,7 +2,7 @@ For my docker project, I installed Portainer, a service that allows you to manag
 This project needs a custom compose.yaml file and docker installed on a system. 
 # Instructions
 to start, create a composition.yaml file and input the following code
-services:
+'''services:
   portainer:
     image: portainer/portainer-ce:alpine
     container_name: portainer
@@ -13,14 +13,10 @@ services:
       - "/var/run/docker.sock:/var/run/docker.sock"
       - "portainer_data:/data"
     restart: always
-***
-
 
 volumes:
   portainer_data:
-***
-
-
+'''
 volumes:
   portainer_data:
 make sure all the spacing and content is correct. there must be no errors
