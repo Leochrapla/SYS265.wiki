@@ -9,8 +9,8 @@ network:
       addresses:
         - <ipaddr/subnet>
       routes:
-       - to: default
-        via: <defaultGateway>
+        - to: default
+          via: <defaultGateway>
       nameservers:
         Addresses:
           - <DnsServer>
