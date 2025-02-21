@@ -22,8 +22,10 @@ exit then: sudo netplan apply
 got to etc/cloud/cloud.cfg
 change hostname from false to true
 save and exit
+```
 sudo hostnamectl-hostname (hostname)
 sudoedit /etc/hosts > edit ubuntu to your selected hostname
+```
 done
 
 # installing docker
