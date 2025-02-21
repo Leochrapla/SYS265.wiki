@@ -3,10 +3,10 @@ In Today's lab, I worked on installing a repository on docker01 from git, making
 Importand Git commands
 git config user.email = sets up the email for you git
 git config user.name = sets up the username for your git. you need both of these to start push/pull
-
+```
 git add <File>  - this adds a file to your next git commit
 git commit - m "blah" - this commits your changes to your github, with a message detailed in the quotes
 git push <remote> - this pushes your changes to whatever remote repository you created
 git status - lets you know what you need to do, what needs to be pushed/commited
 git pull <remote> <branch> - this updates your current repo with what you have on your remote, based on the branch you specify
-
+```
