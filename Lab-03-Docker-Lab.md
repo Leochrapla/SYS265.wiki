@@ -7,10 +7,10 @@ network:
     ens160:
       dhcp4: no
       addresses:
-        - ipaddr/subnet
+        - <ipaddr/subnet>
       routes:
        - to: default
-        via: defaultGateway
+        via: <defaultGateway>
       nameservers:
         Addresses:
           - DnsServer
