@@ -1,7 +1,8 @@
 # Changing ip in Ubuntu: 
  nano /etc/netplan/00-installer-config.yaml
  then enter the following 
- network:
+ ```
+network:
   ethernets:
     ens160:
       dhcp4: no
@@ -14,6 +15,7 @@
         Addresses:
           - DnsServer
    version: 2
+```
 exit then: sudo netplan apply
 
 # how to change hostname
