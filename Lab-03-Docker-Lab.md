@@ -13,7 +13,7 @@ network:
         via: <defaultGateway>
       nameservers:
         Addresses:
-          - DnsServer
+          - <DnsServer>
    version: 2
 ```
 exit then: sudo netplan apply
