@@ -14,6 +14,8 @@ network:
       nameservers:
         Addresses:
           - <DnsServer>
+        search 
+          - <domain>
    version: 2
 ```
 exit then: sudo netplan apply
