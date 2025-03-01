@@ -9,7 +9,7 @@ I generated the key with root, and the Deployer user was unable to access the ke
 * generate the key: ```ssh-keygen```   
 * copy the key to the other boxes: ```ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@<computer>```   
 * start the agent: ```eval $(ssh-agent)```   
-* add a timer for passwordless login: ```ssh-add -t 14400```
+* add a timer for passwordless login: ```ssh-add -t 14400```  
 done
 
 
