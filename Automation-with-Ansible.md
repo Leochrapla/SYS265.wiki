@@ -5,6 +5,5 @@ Generate key
 ssh-keygen -t rsa -b 4096
 ```
 Copy the key over, 
-```
-ssh-copy-id <User>@<Computer>
+```ssh-copy-id <User>@<Computer>
 ```
