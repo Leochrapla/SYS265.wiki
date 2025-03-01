@@ -1,1 +1,4 @@
-keygen and sharing https://www.perplexity.ai/search/i-am-working-as-a-intern-at-a-f6BH6dz.TaueN49KgH6Fmw 
+How to Setup Keygen and Sharing
+
+Generate key
+```ssh-keygen -t rsa -b 4096```
