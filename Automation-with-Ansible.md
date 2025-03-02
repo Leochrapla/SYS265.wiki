@@ -45,11 +45,15 @@ Openssh was not installed, so make sure to follow the following steps to fix it:
 `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
 New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
 `
+[Reference ](https://www.saotn.org/posts/install-openssh-in-windows-server#google_vignette)     
 
+I have run into an issue with wks01 not working, despite running these config settings. they worked for mgmt01  
 
+# Installing Chocolatey
+I had multiple issues with this, so i went the manual route of installing it on wks01 and mgmt01. here is the command to install it: ```Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))```    
+it required multiple reboots 
 
-
-[Reference ](https://www.saotn.org/posts/install-openssh-in-windows-server#google_vignette)   
+This lab caused me many errors, starting with a DNS error that had me pulling my hair out and threatening to nuke the VM. After figuring out that I had not added a "nameservers:" section in my ```00-installer-config.yaml``` to specify my domain, it worked. Things went relatively smoothly until OpenSSH, which was not installed. I did some research until I found a workaround. The one error that remained an issue was the wks01 PowerShell problem. When I attempt to SSH into it or use Ansible, I get a password denied error. This makes no sense, as I can use the same credentials to log in directly. I am still diagnosing this issue. 
 
    
 
