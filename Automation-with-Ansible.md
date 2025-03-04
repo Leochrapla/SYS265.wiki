@@ -1,5 +1,5 @@
 # How to Setup Keygen and Sharing
-
+to make deployer's terminal bash: sudo chsh -s /bin/bash deployer
 * Generate key:```ssh-keygen -t rsa -b 4096```   
 * Copy the key over:  ```ssh-copy-id <User>@<Computer>```   
 done   
