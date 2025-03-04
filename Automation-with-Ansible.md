@@ -4,7 +4,7 @@ to make deployer's terminal bash: sudo chsh -s /bin/bash deployer
 * Copy the key over:  ```ssh-copy-id <User>@<Computer>```   
 done   
 # Install Ansible
-''' sudo apt install ansible sshpass python3-paramiko```
+``` sudo apt install ansible sshpass python3-paramiko```
 # Setup Passwordless Login
 do not run any of these commands in root!!!   
 I generated the key with root, and the Deployer user was unable to access the keys   
