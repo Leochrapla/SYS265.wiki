@@ -42,7 +42,7 @@ First, you need to add the role "File Server Resource Manager" on mgmt through s
 4. login with your named user (leo) and it should show puTTY installing during restart   
 5. puTTY is installed   
 ### Demonstrating Completetion Using Event Viewer   
-1. on wks01, Search > Event Viewer > Windows Logs > Application > Filter Current Log   
+1. on wks01, Search > Event Viewer > Windows Logs > System > Filter Current Log   
 2. Event level: information > Event Source: Application Management Group Policy > replace <All Event IDs> with 302   
 this should show only the successful installation.   
 to do the same on powershell, run: ```Get-EventLog -LogName System -InstanceID 302```   
